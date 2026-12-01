@@ -1,4 +1,12 @@
-
+/*
+ * Name : Cherril
+ * Roll : 590040896
+ * Day  : 35 Question: 1
+ * Date : 02-12-2026
+ *
+ * PROBLEM STATEMENT:
+ * Find the second largest element in an array.
+ */
 #include <stdio.h>
 
 int main()
