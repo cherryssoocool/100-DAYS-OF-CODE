@@ -1,4 +1,12 @@
-
+/*
+ * Name : Cherril
+ * Roll : 590040896
+ * Day  : 35 Question: 2
+ * Date : 02-12-2026
+ *
+ * PROBLEM STATEMENT:
+ * Rotate an array to the right by k positions.
+ */
 #include <stdio.h>
 
 int main()
